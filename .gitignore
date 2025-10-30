@@ -1,0 +1,16 @@
+target/
+.idea/
+.classpath
+.project
+.settings/
+*.iml
+*.class
+*.log
+.DS_Store
+
+# env / creds
+src/main/resources/application.properties
+src/main/resources/application-local.properties
+src/main/resources/application-prod.properties
+*.pem
+*.key
